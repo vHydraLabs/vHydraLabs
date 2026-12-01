@@ -1,10 +1,10 @@
 # vHydra Labs
 
-**vHydra Labs**, con «v» minúscula al principio, es una organización de desarrollo de software sin carácter empresarial. Nuestros proyectos van desde aplicaciones para Android y macOS hasta la emulación de computadoras en el navegador.
+**vHydra Labs**—with a lowercase "v" at the beginning—is a non-commercial software development organization. Our projects range from applications for Android and macOS to browser-based computer emulation and low-level kernel research.
 
-## Proyectos
+## Projects
 
-- **Web VM** emula una PC x86 en tu navegador con QEMU y WebAssembly. Podés probar el disco de arranque incluido o iniciar tu propia imagen ISO. [Abrir Web VM](https://vhydralabs.github.io/Virtual-Machine-WEB/) · [Código fuente](https://github.com/vHydraLabs/Virtual-Machine-WEB)
-- **Wallpapers** es un selector de fondos para Android 14 o superior. Guarda tus fotos y su encuadre para que puedas cambiar el fondo de inicio o de bloqueo sin conexión. [Descargar el APK](https://github.com/vHydraLabs/Wallpapers/releases/latest) · [Código fuente](https://github.com/vHydraLabs/Wallpapers)
-- **Hydra Manager** es un gestor de descargas para macOS en equipos Intel y Apple Silicon. Permite pausar y reanudar descargas, asignar prioridades y limitar la velocidad de cada archivo. [Descargar para macOS](https://github.com/vHydraLabs/Hydra-Manager/releases/latest) · [Código fuente](https://github.com/vHydraLabs/Hydra-Manager)
-- **HakiOS para Galaxy A32 4G** es un proyecto experimental para llevar el núcleo XNU y el entorno de usuario de iOS al Samsung Galaxy A32 4G (SM-A325F). [Código y estado del proyecto](https://github.com/vHydraLabs/hakios-galaxy-a32)
+- **Web VM** emulates an x86 PC within your browser using QEMU and WebAssembly. You can test the included boot disk or load your own ISO image, manage persistent browser virtual disks, and render VGA output up to 120 Hz via WebGL. [Open Web VM](https://vhydralabs.github.io/Virtual-Machine-WEB) · [Source code](https://github.com/vHydraLabs/Virtual-Machine-WEB)
+- **Wallpapers** is an offline wallpaper picker and live weather wallpaper engine for Android 14 and later. It keeps private copies of your imported photos with independent lock and home screen framing, renders real-time solar/lunar cycles and rain physics on glass, and features custom AGSL Liquid Glass shaders alongside Material 3 Expressive and Xiaomi HyperOS 4 themes. [Download APK](https://github.com/vHydraLabs/Wallpapers/releases) · [Source code](https://github.com/vHydraLabs/Wallpapers/)
+- **Hydra Manager** is a Rust-powered download manager for macOS, built as a universal binary for Intel and Apple Silicon. It supports 1–16 segmented HTTP/HTTPS transfers, priority queues, per-download speed limits, persistent history, and six interface languages. [Download for macOS](https://github.com/vHydraLabs/Hydra-Manager/releases) · [Source code](https://github.com/vHydraLabs/Hydra-Manager)
+- **HakiOS for Galaxy A32 4G** is an experimental project aimed at bringing Apple's open XNU kernel and the iOS 16.5 user environment to the Samsung Galaxy A32 4G (SM-A325F/M) via a custom bare-metal MediaTek chainloader (`mtkloader`) and Mali-G52 GPU drivers. [Project code and status](https://github.com/vHydraLabs/hakios-galaxy-a32)
